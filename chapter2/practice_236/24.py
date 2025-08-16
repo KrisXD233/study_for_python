@@ -1,0 +1,4 @@
+name = "akihagongen"
+print(name.title())
+print(name.upper())
+print(name.lower())
